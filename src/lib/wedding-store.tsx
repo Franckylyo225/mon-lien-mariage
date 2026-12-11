@@ -1001,7 +1001,7 @@ export function WeddingProvider({ children }: { children: ReactNode }) {
           .order("created_at", { ascending: false }),
       ]);
 
-      let rows = (list ?? []) as WeddingRow[];
+      let rows = (list ?? []) as unknown as WeddingRow[];
 
       if (rows.length === 0) {
         // Bootstrap: create empty wedding for a brand-new account
@@ -1017,7 +1017,7 @@ export function WeddingProvider({ children }: { children: ReactNode }) {
           setLoading(false);
           return;
         }
-        rows = [created as WeddingRow];
+        rows = [created as unknown as WeddingRow];
       }
 
       setWeddings(rows.map(summarizeWedding));
@@ -1054,7 +1054,7 @@ export function WeddingProvider({ children }: { children: ReactNode }) {
         setLoading(false);
         return;
       }
-      const wRow = w as WeddingRow;
+      const wRow = w as unknown as WeddingRow;
       setWeddingId(wRow.id);
       setCouple(rowToCouple(wRow));
       setAccount({
@@ -1082,8 +1082,8 @@ export function WeddingProvider({ children }: { children: ReactNode }) {
           photoUrl: row.photo_url as string | null,
         })),
       }));
-      setCeremonies((cs ?? []).map((c) => rowToCeremony(c as CeremonyRow)).sort(compareCeremonies));
-      setGuests((gs ?? []).map((g) => rowToGuest(g as GuestRow)));
+      setCeremonies((cs ?? []).map((c) => rowToCeremony(c as unknown as CeremonyRow)).sort(compareCeremonies));
+      setGuests((gs ?? []).map((g) => rowToGuest(g as unknown as GuestRow)));
       setLoading(false);
     })();
   }, [session, activeWeddingId]);
@@ -1389,7 +1389,7 @@ export function WeddingProvider({ children }: { children: ReactNode }) {
       console.error("createNewWedding", error);
       return null;
     }
-    const wRow = created as WeddingRow;
+    const wRow = created as unknown as WeddingRow;
     setWeddings((prev) => [summarizeWedding(wRow), ...prev]);
     await supabase
       .from("profiles")
@@ -1462,7 +1462,7 @@ export function WeddingProvider({ children }: { children: ReactNode }) {
         console.error("duplicateWedding", error);
         return null;
       }
-      const newRow = created as WeddingRow;
+      const newRow = created as unknown as WeddingRow;
 
       const [{ data: srcCeremonies }, { data: srcStory }] = await Promise.all([
         supabase.from("ceremonies").select("*").eq("wedding_id", id).order("sort_order"),

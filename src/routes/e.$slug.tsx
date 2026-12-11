@@ -282,7 +282,7 @@ function PublicInvitationPage() {
     registryTitle: (w as { registry_title?: string | null }).registry_title ?? undefined,
     registryNote: (w as { registry_note?: string | null }).registry_note ?? undefined,
     registryStores:
-      ((w as { registry_stores?: Array<{ name: string; url?: string }> | null })
+      ((w as unknown as { registry_stores?: Array<{ name: string; url?: string }> | null })
         .registry_stores as Couple["registryStores"]) ?? [],
     particleEffectSlug:
       ((w as { particle_effect_slug?: string | null })
