@@ -20,6 +20,7 @@ export type Database = {
           key: string
           value_hash: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           key: string
@@ -52,6 +53,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           author_avatar_url?: string | null
           author_name?: string
@@ -104,7 +106,7 @@ export type Database = {
           maps_url: string | null
           name: string
           notes: string | null
-          program: Json
+          program: NonNullable<Json>
           public_slug: string
           sort_order: number
           status: string
@@ -114,6 +116,7 @@ export type Database = {
           venue: string | null
           wedding_id: string
         }
+        ComputedFields: never
         Insert: {
           capacity?: number | null
           color?: string | null
@@ -125,7 +128,7 @@ export type Database = {
           maps_url?: string | null
           name: string
           notes?: string | null
-          program?: Json
+          program?: NonNullable<Json>
           public_slug?: string
           sort_order?: number
           status?: string
@@ -146,7 +149,7 @@ export type Database = {
           maps_url?: string | null
           name?: string
           notes?: string | null
-          program?: Json
+          program?: NonNullable<Json>
           public_slug?: string
           sort_order?: number
           status?: string
@@ -176,6 +179,7 @@ export type Database = {
           user_id: string | null
           wedding_id: string | null
         }
+        ComputedFields: never
         Insert: {
           id?: string
           recipient_email?: string | null
@@ -223,6 +227,7 @@ export type Database = {
           trigger_key: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           body_html: string
           created_at?: string
@@ -272,6 +277,7 @@ export type Database = {
           status: string
           template_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error_message?: string | null
@@ -304,6 +310,7 @@ export type Database = {
           transactional_email_ttl_minutes: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           auth_email_ttl_minutes?: number
           batch_size?: number
@@ -332,6 +339,7 @@ export type Database = {
           token: string
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -360,6 +368,7 @@ export type Database = {
           message: string
           wedding_id: string
         }
+        ComputedFields: never
         Insert: {
           author_name: string
           author_relation?: string | null
@@ -405,10 +414,11 @@ export type Database = {
           message: string | null
           name: string
           phone: string | null
-          rsvps: Json
+          rsvps: NonNullable<Json>
           source: string
           wedding_id: string
         }
+        ComputedFields: never
         Insert: {
           allowed_plus_ones?: number
           ceremony_ids?: string[]
@@ -421,7 +431,7 @@ export type Database = {
           message?: string | null
           name: string
           phone?: string | null
-          rsvps?: Json
+          rsvps?: NonNullable<Json>
           source?: string
           wedding_id: string
         }
@@ -437,7 +447,7 @@ export type Database = {
           message?: string | null
           name?: string
           phone?: string | null
-          rsvps?: Json
+          rsvps?: NonNullable<Json>
           source?: string
           wedding_id?: string
         }
@@ -455,7 +465,7 @@ export type Database = {
         Row: {
           body: string | null
           created_at: string
-          data: Json
+          data: NonNullable<Json>
           id: string
           read_at: string | null
           title: string
@@ -463,10 +473,11 @@ export type Database = {
           user_id: string
           wedding_id: string | null
         }
+        ComputedFields: never
         Insert: {
           body?: string | null
           created_at?: string
-          data?: Json
+          data?: NonNullable<Json>
           id?: string
           read_at?: string | null
           title: string
@@ -477,7 +488,7 @@ export type Database = {
         Update: {
           body?: string | null
           created_at?: string
-          data?: Json
+          data?: NonNullable<Json>
           id?: string
           read_at?: string | null
           title?: string
@@ -502,6 +513,7 @@ export type Database = {
           referrer: string | null
           wedding_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -530,7 +542,7 @@ export type Database = {
           created_at: string
           currency: string
           id: string
-          metadata: Json
+          metadata: NonNullable<Json>
           payment_method: string | null
           payment_type: string
           paystack_reference: string
@@ -540,12 +552,13 @@ export type Database = {
           user_id: string
           wedding_id: string | null
         }
+        ComputedFields: never
         Insert: {
           amount_fcfa: number
           created_at?: string
           currency?: string
           id?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           payment_method?: string | null
           payment_type?: string
           paystack_reference: string
@@ -560,7 +573,7 @@ export type Database = {
           created_at?: string
           currency?: string
           id?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           payment_method?: string | null
           payment_type?: string
           paystack_reference?: string
@@ -593,6 +606,7 @@ export type Database = {
           user_last_name: string | null
           welcome_email_sent_at: string | null
         }
+        ComputedFields: never
         Insert: {
           active_wedding_id?: string | null
           created_at?: string
@@ -636,6 +650,7 @@ export type Database = {
           user_id: string | null
           wedding_id: string | null
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -677,6 +692,7 @@ export type Database = {
           valid_from: string | null
           valid_until: string | null
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -713,6 +729,7 @@ export type Database = {
           sent_at: string
           wedding_id: string
         }
+        ComputedFields: never
         Insert: {
           milestone: number
           sent_at?: string
@@ -749,6 +766,7 @@ export type Database = {
           message: string | null
           wedding_id: string
         }
+        ComputedFields: never
         Insert: {
           attending: boolean
           ceremony_id?: string | null
@@ -819,6 +837,7 @@ export type Database = {
           updated_at: string
           variant: string
         }
+        ComputedFields: never
         Insert: {
           audience?: string
           created_at?: string
@@ -860,6 +879,7 @@ export type Database = {
           id: string
           ticket_id: string
         }
+        ComputedFields: never
         Insert: {
           author_id: string
           author_role: string
@@ -900,6 +920,7 @@ export type Database = {
           user_id: string
           user_read_at: string | null
         }
+        ComputedFields: never
         Insert: {
           admin_read_at?: string | null
           category?: string
@@ -936,6 +957,7 @@ export type Database = {
           metadata: Json | null
           reason: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -959,6 +981,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -985,6 +1008,7 @@ export type Database = {
           wedding_id: string
           year: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -1029,7 +1053,7 @@ export type Database = {
           contact_name: string | null
           contact_phone: string | null
           countdown_enabled: boolean
-          countdown_style: Json
+          countdown_style: NonNullable<Json>
           countdown_units: string[]
           couple_story: string | null
           created_at: string
@@ -1063,7 +1087,7 @@ export type Database = {
           music_slug: string | null
           onboarding_step: number
           opening_effect_slug: string | null
-          opening_page_config: Json
+          opening_page_config: NonNullable<Json>
           opening_page_effect: string
           opening_page_model: string
           ornament_color: string | null
@@ -1081,13 +1105,13 @@ export type Database = {
           practical_accommodation: string | null
           practical_contact_name: string | null
           practical_contact_phone: string | null
-          practical_custom_fields: Json
+          practical_custom_fields: NonNullable<Json>
           practical_info_enabled: boolean
           practical_parking: string | null
           published_at: string | null
           registry_enabled: boolean
           registry_note: string | null
-          registry_stores: Json
+          registry_stores: NonNullable<Json>
           registry_title: string | null
           rsvp_deadline: string | null
           rsvp_enabled: boolean
@@ -1112,7 +1136,7 @@ export type Database = {
           story_layout: string | null
           story_photo_shape: string | null
           story_section_title: string | null
-          story_style: Json
+          story_style: NonNullable<Json>
           story_title: string | null
           template_id: string
           text_color: string | null
@@ -1121,12 +1145,13 @@ export type Database = {
           theme_block_enabled: boolean
           theme_block_images: string[]
           theme_block_reference: string | null
-          theme_block_style: Json
+          theme_block_style: NonNullable<Json>
           theme_block_title: string | null
           updated_at: string
           wedding_date: string | null
           whatsapp_invite_template: string
         }
+        ComputedFields: never
         Insert: {
           accent?: string | null
           accent_color?: string | null
@@ -1138,7 +1163,7 @@ export type Database = {
           contact_name?: string | null
           contact_phone?: string | null
           countdown_enabled?: boolean
-          countdown_style?: Json
+          countdown_style?: NonNullable<Json>
           countdown_units?: string[]
           couple_story?: string | null
           created_at?: string
@@ -1172,7 +1197,7 @@ export type Database = {
           music_slug?: string | null
           onboarding_step?: number
           opening_effect_slug?: string | null
-          opening_page_config?: Json
+          opening_page_config?: NonNullable<Json>
           opening_page_effect?: string
           opening_page_model?: string
           ornament_color?: string | null
@@ -1190,13 +1215,13 @@ export type Database = {
           practical_accommodation?: string | null
           practical_contact_name?: string | null
           practical_contact_phone?: string | null
-          practical_custom_fields?: Json
+          practical_custom_fields?: NonNullable<Json>
           practical_info_enabled?: boolean
           practical_parking?: string | null
           published_at?: string | null
           registry_enabled?: boolean
           registry_note?: string | null
-          registry_stores?: Json
+          registry_stores?: NonNullable<Json>
           registry_title?: string | null
           rsvp_deadline?: string | null
           rsvp_enabled?: boolean
@@ -1221,7 +1246,7 @@ export type Database = {
           story_layout?: string | null
           story_photo_shape?: string | null
           story_section_title?: string | null
-          story_style?: Json
+          story_style?: NonNullable<Json>
           story_title?: string | null
           template_id?: string
           text_color?: string | null
@@ -1230,7 +1255,7 @@ export type Database = {
           theme_block_enabled?: boolean
           theme_block_images?: string[]
           theme_block_reference?: string | null
-          theme_block_style?: Json
+          theme_block_style?: NonNullable<Json>
           theme_block_title?: string | null
           updated_at?: string
           wedding_date?: string | null
@@ -1247,7 +1272,7 @@ export type Database = {
           contact_name?: string | null
           contact_phone?: string | null
           countdown_enabled?: boolean
-          countdown_style?: Json
+          countdown_style?: NonNullable<Json>
           countdown_units?: string[]
           couple_story?: string | null
           created_at?: string
@@ -1281,7 +1306,7 @@ export type Database = {
           music_slug?: string | null
           onboarding_step?: number
           opening_effect_slug?: string | null
-          opening_page_config?: Json
+          opening_page_config?: NonNullable<Json>
           opening_page_effect?: string
           opening_page_model?: string
           ornament_color?: string | null
@@ -1299,13 +1324,13 @@ export type Database = {
           practical_accommodation?: string | null
           practical_contact_name?: string | null
           practical_contact_phone?: string | null
-          practical_custom_fields?: Json
+          practical_custom_fields?: NonNullable<Json>
           practical_info_enabled?: boolean
           practical_parking?: string | null
           published_at?: string | null
           registry_enabled?: boolean
           registry_note?: string | null
-          registry_stores?: Json
+          registry_stores?: NonNullable<Json>
           registry_title?: string | null
           rsvp_deadline?: string | null
           rsvp_enabled?: boolean
@@ -1330,7 +1355,7 @@ export type Database = {
           story_layout?: string | null
           story_photo_shape?: string | null
           story_section_title?: string | null
-          story_style?: Json
+          story_style?: NonNullable<Json>
           story_title?: string | null
           template_id?: string
           text_color?: string | null
@@ -1339,7 +1364,7 @@ export type Database = {
           theme_block_enabled?: boolean
           theme_block_images?: string[]
           theme_block_reference?: string | null
-          theme_block_style?: Json
+          theme_block_style?: NonNullable<Json>
           theme_block_title?: string | null
           updated_at?: string
           wedding_date?: string | null
